@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="pl" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kursy // Akademia JAZ</title><link rel="stylesheet" th:href="@{/css/app.css}" href="/css/app.css"></head>
+<body><header class="topbar"><a class="brand" th:href="@{/}">JAZ//ACADEMY</a><nav><a class="active" th:href="@{/courses}">Kursy</a><a class="button small" th:href="@{/courses/new}">Dodaj kurs</a></nav></header>
+<main class="page"><div class="page-heading"><div><p class="eyebrow">KATALOG</p><h1 th:text="${heading}">Dostępne kursy</h1></div><a class="button" th:href="@{/courses/new}">+ Nowy kurs</a></div>
+<div class="grid"><article class="card" th:each="course : ${courses}"><div class="card-meta"><span th:text="${course.level}">Poziom</span><span th:text="|${course.hours} h|">0 h</span></div><h2 th:text="${course.name}">Nazwa kursu</h2><p th:text="${course.description}">Opis</p><a class="text-link" th:href="@{/courses/{id}(id=${course.id})}">Szczegóły →</a></article></div>
+<p class="empty" th:if="${#lists.isEmpty(courses)}">Brak kursów. Dodaj pierwszy kurs.</p></main></body></html>

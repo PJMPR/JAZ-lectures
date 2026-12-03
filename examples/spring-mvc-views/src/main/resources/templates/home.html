@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="pl" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Akademia JAZ</title><link rel="stylesheet" th:href="@{/css/app.css}" href="/css/app.css"></head>
+<body><header class="topbar"><a class="brand" th:href="@{/}">JAZ//ACADEMY</a><nav><a th:href="@{/courses}">Kursy</a><a class="button small" th:href="@{/courses/new}">Dodaj kurs</a></nav></header>
+<main class="hero"><div><p class="eyebrow">SPRING MVC // DEMO</p><h1>Nawigacja między<br><em>widokami</em></h1><p class="lead">Przykładowa aplikacja pokazująca kontrolery, model, szablony Thymeleaf, formularze i wzorzec Post/Redirect/Get.</p><div class="actions"><a class="button" th:href="@{/courses}">Zobacz kursy →</a><a class="text-link" th:href="@{/courses/new}">Utwórz nowy</a></div></div><aside class="stat"><strong th:text="${courseCount}">3</strong><span>kursy w katalogu</span></aside></main>
+</body></html>

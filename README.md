@@ -13,6 +13,7 @@ Dostępne wykłady:
 - „DTO, record i klient HTTP” — `lectures/http-dto-records/index.html`.
 - „ORM i Spring Data JPA” — `lectures/spring-data-jpa/index.html`.
 - „Kontrolery w Spring” — `lectures/spring-controllers/index.html`.
+- „Spring MVC i widoki” — `lectures/spring-mvc-views/index.html`.
 
 ## Uruchomienie strony
 
@@ -43,3 +44,5 @@ Projekt `examples/http-client` pokazuje rekordy DTO, konfigurację, budowanie UR
 Projekt `examples/spring-data-jpa` pokazuje mapowanie encji, relację i repozytoria Spring Data JPA z PostgreSQL.
 
 Projekt `examples/spring-controllers` pokazuje kontrolery REST, mapowanie URL, parametry żądania, rekordy DTO i walidację.
+
+Projekt `examples/spring-mvc-views` pokazuje widoki Thymeleaf, przekazywanie modelu, formularze, walidację i nawigację z Post/Redirect/Get.
